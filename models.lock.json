@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "note": "Three files are needed. Revisions are pinned commits of the Hugging Face repos, not 'main'. Verify sha256 after download (see docs/MODELS.md).",
+  "files": [
+    {
+      "name": "Wan2.2-TI2V-5B-Q8_0.gguf",
+      "role": "diffusion model (DiT), Q8_0",
+      "repo": "QuantStack/Wan2.2-TI2V-5B-GGUF",
+      "revision": "57437632ddd08bdcbd1508c866aa22e126ed51d2",
+      "path": "Wan2.2-TI2V-5B-Q8_0.gguf",
+      "url": "https://huggingface.co/QuantStack/Wan2.2-TI2V-5B-GGUF/resolve/57437632ddd08bdcbd1508c866aa22e126ed51d2/Wan2.2-TI2V-5B-Q8_0.gguf",
+      "bytes": 5400179040,
+      "sha256": "57bece983817ab2f957546683bb670f13be7d99022d45674840cd999a050ea8f",
+      "license": "Apache-2.0",
+      "base_model": "Wan-AI/Wan2.2-TI2V-5B"
+    },
+    {
+      "name": "Wan2.2_VAE.safetensors",
+      "role": "VAE",
+      "repo": "QuantStack/Wan2.2-TI2V-5B-GGUF",
+      "revision": "57437632ddd08bdcbd1508c866aa22e126ed51d2",
+      "path": "VAE/Wan2.2_VAE.safetensors",
+      "url": "https://huggingface.co/QuantStack/Wan2.2-TI2V-5B-GGUF/resolve/57437632ddd08bdcbd1508c866aa22e126ed51d2/VAE/Wan2.2_VAE.safetensors",
+      "bytes": 1409400960,
+      "sha256": "e40321bd36b9709991dae2530eb4ac303dd168276980d3e9bc4b6e2b75fed156",
+      "license": "Apache-2.0",
+      "base_model": "Wan-AI/Wan2.2-TI2V-5B"
+    },
+    {
+      "name": "umt5-xxl-encoder-Q5_K_M.gguf",
+      "role": "text encoder (UMT5-XXL encoder), Q5_K_M",
+      "repo": "city96/umt5-xxl-encoder-gguf",
+      "revision": "b535255bee98c2b0a59ea7c0ae2dcd0c6657b3b7",
+      "path": "umt5-xxl-encoder-Q5_K_M.gguf",
+      "url": "https://huggingface.co/city96/umt5-xxl-encoder-gguf/resolve/b535255bee98c2b0a59ea7c0ae2dcd0c6657b3b7/umt5-xxl-encoder-Q5_K_M.gguf",
+      "bytes": 4145878880,
+      "sha256": "eaea358bb438c5d211721a4feecc162000e3636e9cb96f51e216f1f44ebd12ce",
+      "license": "Apache-2.0",
+      "base_model": "google/umt5-xxl"
+    }
+  ]
+}

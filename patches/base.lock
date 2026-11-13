@@ -1,0 +1,8 @@
+# Upstream pins for the patch series. Format: KEY=VALUE, one per line, '#' starts a comment.
+# Use exactly these commits. ggml-org/ggml is NOT the same code; the patches only fit leejet/ggml.
+SD_REPO=https://github.com/leejet/stable-diffusion.cpp
+SD_COMMIT=32d516c0197ed5ca31305b8575e14eb1451fad33
+SD_TAG=master-1088-32d516c
+# ggml is the sd.cpp submodule at path "ggml" (leejet fork). The SD_COMMIT above pins this commit:
+GGML_REPO=https://github.com/leejet/ggml.git
+GGML_COMMIT=d803c238f67915fb825a9aa4df27b99356d51597

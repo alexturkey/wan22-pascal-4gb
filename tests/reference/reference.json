@@ -1,0 +1,13 @@
+{
+  "note": "Machine-readable index of the three reference runs. Hash lists are in sha256sum format.",
+  "seed": 42,
+  "resolution": "832x480",
+  "fps": 24,
+  "prompt_sha256": "b7633e1eca6748796ace0fe5460a2162c2fa7d1f50e8d555899867a8bef83123",
+  "negative_prompt_sha256": "ce96e0324e4b54ce4b6e867f669ca520952e1a34cc116543516b1897f0d3c47e",
+  "runs": [
+    {"name": "smoke_17", "frames": 17, "steps": 20, "hashes": "frames_17.sha256"},
+    {"name": "two_seconds_49", "frames": 49, "steps": 20, "hashes": "frames_49.sha256"},
+    {"name": "five_seconds_121", "frames": 121, "steps": 50, "hashes": "frames_121_50steps.sha256"}
+  ]
+}
