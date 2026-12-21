@@ -148,4 +148,4 @@ What we could not find, as far as we looked: a recipe that runs the full model o
 - The negative prompt is the official one from the Wan 2.2 configuration (`shared_config.py`, Apache-2.0).
 - ffmpeg is not included; it is optional and you install it yourself.
 
-This project is not affiliated with Alibaba/Wan-AI, leejet or NVIDIA, and is not an official Wan release. Please label generated videos as AI-generated.
+This project is not affiliated with Alibaba/Wan-AI, leejet or NVIDIA, and is not an official Wan release. Please label generated videos as AI-generated ([ETHICS.md](ETHICS.md)).

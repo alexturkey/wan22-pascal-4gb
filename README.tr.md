@@ -148,4 +148,4 @@ Baktığımız kadarıyla bulamadıklarımız: tam modeli 4 GB'lık Pascal kartt
 - Negatif istem Wan 2.2 yapılandırmasındaki (`shared_config.py`, Apache-2.0) resmî metindir.
 - ffmpeg pakette yok; isteğe bağlıdır, kendiniz kurarsınız.
 
-Bu proje Alibaba/Wan-AI, leejet ya da NVIDIA ile bağlantılı değildir ve resmî bir Wan sürümü değildir. Ürettiğiniz videoları yapay zekâ ürünü olarak etiketleyin.
+Bu proje Alibaba/Wan-AI, leejet ya da NVIDIA ile bağlantılı değildir ve resmî bir Wan sürümü değildir. Ürettiğiniz videoları yapay zekâ ürünü olarak etiketleyin ([ETHICS.md](ETHICS.md)).
